@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gawaar Graduates &amp; Scholars (GG&amp;S)</title>
+<meta name="description" content="GG&S is a non-profit network of graduates, scholars and professionals promoting academic excellence, leadership, research and community service. Juba, South Sudan.">
+<link rel="icon" type="image/png" href="logo.png">
+<style>
+:root{--ink:#111a2b;--green:#12335d;--green2:#1d4a85;--gold:#d8a31c;--mist:#eef2f8;--line:#d3dbe8;--muted:#4a566b;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--white)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em;color:var(--green)}
+h1{font-size:clamp(2rem,7vw,3.4rem)}
+h2{font-size:clamp(1.6rem,5vw,2.25rem)}
+h3{font-size:1.2rem}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--green2)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--white);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font:700 1.25rem Georgia,serif;color:var(--green);text-decoration:none;white-space:nowrap}
+.brand img{border-radius:50%}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{padding:8px 11px;text-decoration:none;color:var(--ink);font-size:.95rem;white-space:nowrap;border-radius:6px}
+nav a:hover{background:var(--mist)}
+.hero{background:var(--green);color:var(--white);padding:64px 0 56px;border-bottom:6px solid var(--gold)}
+.herologo{display:block;border-radius:50%;margin-bottom:18px;background:#fff}
+.hero h1{color:var(--white);margin-bottom:.3em}
+.hero .tag{font:italic 1.2rem Georgia,serif;color:#e8d9a8;margin-bottom:1.2em}
+.hero p{color:#e3eaf5;font-size:1.1rem}
+.motto{display:flex;flex-wrap:wrap;gap:6px 22px;margin:26px 0 30px;font:700 1.35rem Georgia,serif}
+.motto span{opacity:0;animation:rise .7s ease forwards}
+.motto span:nth-child(2){animation-delay:.35s}.motto span:nth-child(3){animation-delay:.7s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid var(--gold)}
+.btn.main{background:var(--gold);color:#241a02}
+.btn.alt{color:var(--white)}
+.btn:hover{filter:brightness(1.08)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+section.tint{background:var(--mist)}
+.lead{font-size:1.15rem;color:var(--muted)}
+.grid{display:grid;gap:26px 34px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:28px}
+.item{border-top:3px solid var(--gold);padding-top:12px}
+.item p{margin:0;color:var(--muted)}
+.big{font:1.45rem/1.4 Georgia,serif;color:var(--green);max-width:30ch;border-left:5px solid var(--gold);padding-left:18px;margin:0}
+ul{padding-left:1.2em;margin:.4em 0 1em}
+li{margin-bottom:.35em}
+.cols{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.quote{font:italic 1.25rem/1.5 Georgia,serif;border-left:5px solid var(--gold);padding-left:18px;margin:20px 0 6px;max-width:60ch}
+.who{font-weight:700;margin-bottom:2em}
+.role{border-top:1px solid var(--line);padding:14px 0}
+.role h3{margin-bottom:.1em}
+.role .nm{font-weight:700;margin-bottom:.2em}
+.role .nm.tba{font-weight:400;color:var(--muted);font-style:italic}
+.role p{margin:0;color:var(--muted)}
+.flow{list-style:none;padding:0;margin:20px 0;max-width:320px}
+.flow li{border:2px solid var(--green);padding:10px 16px;text-align:center;font-weight:700;color:var(--green);background:var(--white);position:relative;margin:0 0 22px}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-20px;height:18px;border-left:2px solid var(--gold)}
+.cat{border-top:3px solid var(--green);padding-top:12px}
+.steps{list-style:none;padding:0;margin:20px 0;counter-reset:s}
+.steps li{counter-increment:s;padding:12px 0 12px 54px;position:relative;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:36px;height:36px;border-radius:50%;background:var(--green);color:var(--white);font-weight:700;display:grid;place-items:center}
+.contact a{font-weight:700;font-size:1.1rem}
+footer{background:var(--green);color:#cdd8ea;padding:28px 0;text-align:center;font-size:.95rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.motto span{animation:none;opacity:1}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#home"><img src="logo.png" alt="" width="44" height="44"><b>GG<span>&amp;</span>S</b></a>
+    <nav aria-label="Main">
+      <a href="#who">Who we are</a>
+      <a href="#what">What we do</a>
+      <a href="#vision">Vision &amp; Mission</a>
+      <a href="#values">Values</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#membership">Membership</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <div class="wrap">
+      <img class="herologo" src="logo.png" alt="Gawaar Graduates &amp; Scholars logo" width="130" height="130">
+      <h1>Gawaar Graduates &amp; Scholars (GG&amp;S)</h1>
+      <p class="tag">Empowering Minds, Inspiring Leaders, Transforming Communities</p>
+      <p>A dynamic network of graduates, scholars and professionals committed to promoting academic excellence, leadership development, research, innovation and community service.</p>
+      <div class="motto" aria-label="Our motto"><span>Knowledge.</span><span>Leadership.</span><span>Service.</span></div>
+      <div class="btns">
+        <!-- Replace #how-to-join below with your Google Form registration link -->
+        <a class="btn main" href="#how-to-join">Register as a graduate or scholar</a>
+        <a class="btn alt" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSmRdNKqRncaeLUsemkOdVL3FCKjTjcxV44jfe5tjSdk0kzW88J3rhawK8yT63Wx0AHYW-Thw3XGEri/pubhtml?gid=881486035&amp;single=true" target="_blank" rel="noopener">View graduates &amp; scholars list</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="who">
+    <div class="wrap">
+      <h2>Who we are</h2>
+      <p class="lead">Gawaar Graduates &amp; Scholars (GG&amp;S) is a non-profit academic and professional network that brings together graduates, scholars, researchers and professionals who share a common commitment to educational advancement, leadership development and community service.</p>
+      <div class="grid">
+        <div class="item"><h3>What we do for members</h3><p>Established to promote intellectual growth and social progress, GG&amp;S serves as a platform for knowledge sharing, mentorship, research collaboration, professional networking and community engagement. Through collective action and a shared vision, we empower individuals to excel academically, professionally and socially while contributing to the development of our communities and nation.</p></div>
+        <div class="item"><h3>Our belief</h3><p>We believe that education is a powerful catalyst for positive change and that empowered graduates and scholars can play a significant role in shaping a more prosperous, innovative and inclusive society.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="what" class="tint">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="lead">GG&amp;S turns education into action. Through our programmes and activities, we connect graduates and scholars, share knowledge and serve the Gawaar community.</p>
+      <div class="grid">
+        <div class="item"><h3>Learn</h3><p>We hold online discussions, presentations and scholarly dialogue at a consistent academic standard, so members keep learning from one another.</p></div>
+        <div class="item"><h3>Open doors</h3><p>We share information on scholarships, jobs, trainings and fellowships, and support members with their applications and career guidance.</p></div>
+        <div class="item"><h3>Mentor</h3><p>We guide young graduates and students toward their academic and career goals. Students are welcome to join our mentorship activities.</p></div>
+        <div class="item"><h3>Research</h3><p>We encourage evidence-based work on issues affecting our community, including education, health, floods and livelihoods.</p></div>
+        <div class="item"><h3>Champion education</h3><p>We promote education awareness, with a special focus on keeping girls in school.</p></div>
+        <div class="item"><h3>Build peace</h3><p>We foster dialogue and good relations with neighbouring communities, and encourage peaceful coexistence.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vision">
+    <div class="wrap">
+      <h2>Our vision</h2>
+      <p class="big">To be a leading community of graduates and scholars advancing education, leadership, innovation and sustainable development.</p>
+      <h2 style="margin-top:2em">Our mission</h2>
+      <div class="grid">
+        <div class="item"><h3>Mentorship and knowledge sharing</h3><p>We empower graduates, scholars and students through mentorship and the sharing of knowledge.</p></div>
+        <div class="item"><h3>Research and networking</h3><p>We connect members across fields and institutions to collaborate on research and build strong professional networks.</p></div>
+        <div class="item"><h3>Community service and lifelong learning</h3><p>We serve our communities and encourage lifelong learning, fostering positive change.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="values" class="tint">
+    <div class="wrap">
+      <h2>Our core values</h2>
+      <div class="grid">
+        <div class="item"><h3>Excellence and integrity</h3><p>We pursue the highest standards in education, research, leadership and professional development. We uphold honesty, accountability, transparency and ethical conduct in all our activities.</p></div>
+        <div class="item"><h3>Leadership and collaboration</h3><p>We encourage responsible leadership that inspires positive transformation within communities and institutions. We value partnerships, teamwork and mutual support in achieving shared goals.</p></div>
+        <div class="item"><h3>Innovation and service</h3><p>We embrace creativity, research and forward-thinking approaches to address contemporary challenges. We are committed to serving our communities and contributing to social and economic development.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="objectives">
+    <div class="wrap">
+      <h2>Our objectives</h2>
+      <div class="cols">
+        <div><h3>Academic excellence and growth</h3><ul><li>Promote academic excellence and lifelong learning.</li><li>Foster leadership and professional growth among members.</li><li>Encourage research, innovation and knowledge exchange.</li></ul></div>
+        <div><h3>Mentorship and networking</h3><ul><li>Create mentorship opportunities for students and emerging professionals.</li><li>Strengthen networks among graduates, scholars and professionals.</li><li>Facilitate collaboration among academic, professional and development stakeholders.</li></ul></div>
+        <div><h3>Community and advocacy</h3><ul><li>Support community development and social responsibility initiatives.</li><li>Advocate for educational advancement and access to quality learning opportunities.</li></ul></div>
+      </div>
+      <h2 style="margin-top:2em">Our commitment</h2>
+      <div class="grid">
+        <div class="item"><h3>A culture of learning</h3><p>We are committed to fostering a culture of learning, inclusion, excellence and service.</p></div>
+        <div class="item"><h3>Empowering people and communities</h3><p>We strive to empower individuals and strengthen communities.</p></div>
+        <div class="item"><h3>Vision for future generations</h3><p>We contribute to the advancement of education and leadership for future generations.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="leadership" class="tint">
+    <div class="wrap">
+      <h2>Leadership team</h2>
+      <p class="lead">The leadership of Gawaar Graduates &amp; Scholars (GG&amp;S) is committed to advancing the organization's mission of promoting academic excellence, professional development, leadership and community service. Our leadership team works collaboratively to provide strategic direction, strengthen partnerships and create opportunities that empower members and contribute to positive societal change.</p>
+      <h3 style="margin-top:1.6em">Message from the President</h3>
+      <p class="quote">"At Gawaar Graduates &amp; Scholars, we believe that education, leadership and service are the foundations of sustainable development. Together, we are building a community that empowers individuals, creates opportunities, and inspires positive change for future generations."</p>
+      <p class="who">Dabuol Steven Nuor, President, Gawaar Graduates &amp; Scholars (GG&amp;S)</p>
+
+      <h3>Executive Committee</h3>
+      <div class="role"><h3>President</h3><p class="nm">Dabuol Steven Nuor</p><p>Provides overall leadership and strategic direction for GG&amp;S, oversees organizational initiatives, represents the organization in official engagements, and ensures the achievement of its vision, mission and objectives.</p></div>
+      <div class="role"><h3>Vice President</h3><p class="nm tba">Name to be announced</p><p>Supports the President in carrying out organizational responsibilities and coordinates key programmes, projects and member engagement activities.</p></div>
+      <div class="role"><h3>Secretary General</h3><p class="nm tba">Name to be announced</p><p>Manages organizational records, correspondence, meeting documentation and administrative coordination while ensuring effective communication among members.</p></div>
+      <div class="role"><h3>Treasurer</h3><p class="nm tba">Name to be announced</p><p>Oversees financial management, budgeting, accountability and reporting to ensure transparency and responsible stewardship of organizational resources.</p></div>
+      <div class="role"><h3>Programs and Partnerships Coordinator</h3><p class="nm tba">Name to be announced</p><p>Coordinates programmes, events, strategic partnerships and stakeholder engagement initiatives that support the organization's goals.</p></div>
+      <div class="role"><h3>Communications and Public Relations Officer</h3><p class="nm tba">Name to be announced</p><p>Leads organizational communications, public relations, social media engagement and information sharing with members and the wider community.</p></div>
+
+      <div class="cols" style="margin-top:2.2em">
+        <div>
+          <h3>Leadership principles</h3>
+          <ul><li>Integrity and accountability</li><li>Service to members and communities</li><li>Excellence and professionalism</li><li>Inclusivity and collaboration</li><li>Innovation and continuous learning</li><li>Transparency and good governance</li></ul>
+        </div>
+        <div>
+          <h3>Organizational structure</h3>
+          <p>GG&amp;S operates through a collaborative leadership framework that promotes accountability, participation and effective decision-making.</p>
+          <ol class="flow" aria-label="Structure from top to bottom"><li>General Assembly</li><li>Executive Committee</li><li>Program Committees</li><li>Members</li></ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="membership">
+    <div class="wrap">
+      <h2>Membership</h2>
+      <p class="lead">GG&amp;S welcomes individuals who are passionate about education, leadership, professional development, research and community service. Our membership provides opportunities to connect with a diverse network of scholars, graduates, students, researchers and professionals committed to creating positive impact. By becoming a member, you join a growing community dedicated to learning, collaboration, innovation and service.</p>
+
+      <h3 style="margin-top:1.6em">Why join GG&amp;S?</h3>
+      <div class="grid">
+        <div class="item"><h3>Connect</h3><p>Build meaningful professional networks and collaborate with fellow graduates and scholars.</p></div>
+        <div class="item"><h3>Grow</h3><p>Access mentorship, career guidance and opportunities to develop your leadership and professional skills.</p></div>
+        <div class="item"><h3>Learn</h3><p>Take part in discussions, workshops and seminars, and engage in research, innovation and knowledge sharing.</p></div>
+        <div class="item"><h3>Serve</h3><p>Contribute to community development and receive updates on scholarships, jobs and training.</p></div>
+      </div>
+
+      <h3 style="margin-top:2em">Membership categories</h3>
+      <div class="grid">
+        <div class="cat"><h3>Graduate Member</h3><p>For Gawaar graduates with a Diploma, Bachelor's degree, Postgraduate Diploma, Master's degree or PhD.</p><ul><li>Professional networking</li><li>Leadership opportunities</li><li>Research collaboration</li><li>Professional development programmes</li></ul></div>
+        <div class="cat"><h3>Professional Member</h3><p>For graduates working in public, private, academic, humanitarian or development sectors.</p><ul><li>Strategic networking</li><li>Mentorship involvement</li><li>Professional recognition</li><li>A voice in decision-making</li></ul></div>
+        <div class="cat"><h3>Student Friend</h3><p>For students enrolled in colleges, universities or professional institutions. Student Friends are not full members and become members after graduating.</p><ul><li>Academic mentorship</li><li>Leadership development opportunities</li><li>Networking</li><li>Participation in selected GG&amp;S activities</li></ul></div>
+        <div class="cat"><h3>Honorary Member</h3><p>Awarded to distinguished individuals who have made significant contributions to education, leadership, research or community development.</p><ul><li>Recognition by GG&amp;S</li><li>Advisory and mentorship opportunities</li><li>Participation in major events</li></ul></div>
+      </div>
+
+      <div class="cols" style="margin-top:2.2em">
+        <div><h3>Member responsibilities</h3><ul><li>Uphold the values and principles of GG&amp;S</li><li>Act with integrity and professionalism</li><li>Support GG&amp;S programmes and activities</li><li>Promote knowledge sharing and collaboration</li><li>Respect diversity and inclusiveness</li><li>Contribute positively to our mission and objectives</li></ul></div>
+        <div><h3>Eligibility</h3><ul><li>Support the vision, mission and values of GG&amp;S</li><li>Show commitment to education, leadership or community service</li><li>Complete the online registration form</li><li>Follow the Forum's rules and code of conduct</li></ul></div>
+        <div><h3>What the form asks</h3><p>Full name, WhatsApp number, sex, email, current location, highest qualification, field of study, university or institution, country of study, year of graduation, employment status, and occupation or organisation.</p></div>
+      </div>
+
+      <h3 id="how-to-join" style="margin-top:2em">How to join</h3>
+      <ol class="steps">
+        <li>Complete the online registration form. <!-- Replace # below with your Google Form link --><a href="#">Open the form</a></li>
+        <li>Provide your personal and academic details.</li>
+        <li>Your details are added to the GG&amp;S membership database.</li>
+        <li>Receive updates, and get your name, qualification and year of graduation on the public list on this website.</li>
+      </ol>
+      <p><a class="btn main" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSmRdNKqRncaeLUsemkOdVL3FCKjTjcxV44jfe5tjSdk0kzW88J3rhawK8yT63Wx0AHYW-Thw3XGEri/pubhtml?gid=881486035&amp;single=true" target="_blank" rel="noopener">View graduates &amp; scholars list</a></p>
+      <p>See the Gawaar graduates and scholars who have been listed with their qualifications and graduation year.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="tint contact">
+    <div class="wrap">
+      <h2>Get in touch with Gawaar Graduates &amp; Scholars</h2>
+      <p class="lead">We would love to hear from you. Whether you have questions, suggestions, partnership opportunities, or would like to learn more about our activities and initiatives, please feel free to contact us.</p>
+      <p>GG&amp;S welcomes communication from graduates, students, scholars, partners, institutions and all individuals who share our commitment to education, unity, leadership and community development. For a correction to your listing, write to us too.</p>
+      <h3>Contact information</h3>
+      <p>Email: <a href="mailto:dabuolnuor@gmail.com">dabuolnuor@gmail.com</a><br>
+      Phone: <a href="tel:+211927882880">+211 927 882 880</a><br>
+      Phone: <a href="tel:+211918404382">+211 918 404 382</a><br>
+      Juba, South Sudan</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Juba, South Sudan | Copyright 2026 Gawaar Graduates &amp; Scholars</div>
+</footer>
+
+</body>
+</html>
