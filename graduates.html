@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graduation Photos | Gawaar Graduates &amp; Scholars (GG&amp;S)</title>
+<meta name="description" content="Graduation photos of Gawaar graduates and scholars, with their qualifications and year of graduation.">
+<link rel="icon" type="image/png" href="gawaar-logo.png">
+<style>
+:root{--ink:#111a2b;--navy:#12335d;--navy2:#1d4a85;--gold:#d8a31c;--mist:#eef2f8;--line:#d3dbe8;--muted:#4a566b}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;color:var(--navy);margin:0 0 .4em}
+a{color:var(--navy2)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font:700 1.25rem Georgia,serif;color:var(--navy);text-decoration:none}
+.brand img{border-radius:50%}
+.brand span{color:var(--gold)}
+.back{font-weight:700;text-decoration:none;padding:8px 12px;border-radius:6px}
+.back:hover{background:var(--mist)}
+.top{background:var(--navy);color:#fff;padding:48px 0 40px;border-bottom:6px solid var(--gold)}
+.top h1{color:#fff;font-size:clamp(1.9rem,6vw,3rem)}
+.top p{color:#e3eaf5;max-width:60ch;margin:0}
+main{padding:44px 0 56px}
+.grid{display:grid;gap:30px 24px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.person{border-top:3px solid var(--gold);padding-top:12px}
+.photo{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--mist);display:block;margin-bottom:12px}
+.initials{width:100%;aspect-ratio:4/5;background:var(--mist);color:var(--navy);display:grid;place-items:center;font:700 2.6rem Georgia,serif;margin-bottom:12px}
+.person h3{font-size:1.15rem;margin-bottom:.15em}
+.person p{margin:0;color:var(--muted);font-size:.97rem}
+.person .yr{font-weight:700;color:var(--navy2)}
+.empty{background:var(--mist);padding:26px;border-left:5px solid var(--gold)}
+.note{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.96rem}
+footer{background:var(--navy);color:#cdd8ea;padding:26px 0;text-align:center;font-size:.95rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="gawaar-logo.png" alt="" width="44" height="44"><b>GG<span>&amp;</span>S</b></a>
+    <a class="back" href="index.html">&larr; Back to home</a>
+  </div>
+</header>
+
+<div class="top">
+  <div class="wrap">
+    <h1>Graduation photos</h1>
+    <p>Access the graduation photos of GG&amp;S here.</p>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+    <div id="list" class="grid"></div>
+    <div id="empty" class="empty" hidden>
+      <h2>Photos will appear here soon</h2>
+      <p>We are collecting photos from our graduates. If you are a Gawaar graduate or scholar, send us yours.</p>
+    </div>
+    <p class="note">Want your graduation photo on this page? Email your photo, full name, qualification, institution and year of graduation to <a href="mailto:dabuolnuor@gmail.com">dabuolnuor@gmail.com</a>. Photos are published only with the graduate’s consent.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">Juba, South Sudan | Copyright 2026 Gawaar Graduates &amp; Scholars</div>
+</footer>
+
+<script>
+// ADD A GRADUATE: copy one line below, change the details, keep the comma at the end.
+// The photo must be uploaded in the "graduates" folder of the repository.
+var GRADUATES = [
+  // {name:"Full Name", qualification:"Bachelor of Arts in Education", institution:"University name", year:"2025", photo:"graduates/full-name.jpg"},
+];
+
+var list = document.getElementById("list");
+if (!GRADUATES.length) {
+  document.getElementById("empty").hidden = false;
+}
+GRADUATES.forEach(function (g) {
+  var box = document.createElement("div");
+  box.className = "person";
+
+  function initials() {
+    var d = document.createElement("div");
+    d.className = "initials";
+    d.textContent = g.name.split(" ").slice(0, 2).map(function (w) { return w.charAt(0); }).join("").toUpperCase();
+    return d;
+  }
+
+  if (g.photo) {
+    var img = document.createElement("img");
+    img.className = "photo";
+    img.loading = "lazy";
+    img.alt = "Graduation photo of " + g.name;
+    img.src = g.photo;
+    img.onerror = function () { box.replaceChild(initials(), img); };
+    box.appendChild(img);
+  } else {
+    box.appendChild(initials());
+  }
+
+  var h = document.createElement("h3");
+  h.textContent = g.name;
+  box.appendChild(h);
+
+  [g.qualification, g.institution].forEach(function (t) {
+    if (t) { var p = document.createElement("p"); p.textContent = t; box.appendChild(p); }
+  });
+  if (g.year) {
+    var y = document.createElement("p");
+    y.className = "yr";
+    y.textContent = "Class of " + g.year;
+    box.appendChild(y);
+  }
+  list.appendChild(box);
+});
+</script>
+</body>
+</html>
