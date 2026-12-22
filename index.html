@@ -200,6 +200,18 @@ nav a:nth-child(1){animation-delay:1.20s}nav a:nth-child(2){animation-delay:1.35
 @keyframes orbO{from{opacity:.6}to{opacity:1}}
 @keyframes gwShine{from{color:#f0b82c;text-shadow:0 0 6px rgba(255,210,77,.35),0 1px 2px rgba(0,0,0,.4)}to{color:#fff0a8;text-shadow:0 0 18px rgba(255,226,110,.95),0 1px 2px rgba(0,0,0,.4)}}
 
+/* Graduation photos: full size, natural shape, tap to enlarge */
+#photos .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 28px;align-items:start}
+#photos .gimg{display:block;width:100%;height:auto;border-radius:8px;background:var(--mist);cursor:zoom-in;box-shadow:0 8px 22px -12px rgba(18,51,93,.45);transition:transform .35s ease,box-shadow .35s ease}
+#photos .gimg:hover{transform:scale(1.02);box-shadow:0 14px 30px -12px rgba(18,51,93,.55)}
+#photos figcaption{padding-top:10px;font-weight:600;color:var(--navy)}
+.lb{position:fixed;inset:0;z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;background:rgba(10,20,40,.94);cursor:zoom-out}
+.lb.open{display:flex;animation:lbIn .3s ease}
+.lb img{max-width:100%;max-height:82vh;object-fit:contain;border-radius:6px;box-shadow:0 12px 40px rgba(0,0,0,.55)}
+.lb p{margin:0;color:#fff;font:600 1rem Georgia,serif;text-align:center}
+.lb b{position:absolute;top:12px;right:18px;color:#fff;font:700 34px/1 Georgia,serif}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+
 /* Title shimmer instead of an underline */
 /* Title words float and twinkle like the gold */
 .hero h1 .w{display:inline-block}
@@ -431,35 +443,35 @@ section h2.in{animation:h2glow 1.6s ease .4s 1}
       <div class="grid">
 <!-- ADD PHOTOS BELOW -->
 <figure class="item" style="margin:0">
-  <img src="grad1.jpg" alt="Graduation procession" loading="lazy" style="width:100%;height:320px;object-fit:contain">
+  <img src="grad1.jpg" alt="Graduation procession" loading="lazy" class="gimg">
   <figcaption>Graduation procession</figcaption>
 </figure>
 <figure class="item" style="margin:0">
-  <img src="grad2.jpg" alt="Research presentation" loading="lazy" style="width:100%;height:320px;object-fit:contain">
+  <img src="grad2.jpg" alt="Research presentation" loading="lazy" class="gimg">
   <figcaption>Research presentation</figcaption>
 </figure>
 <figure class="item" style="margin:0">
-  <img src="grad3.jpg" alt="Research book" loading="lazy" style="width:100%;height:320px;object-fit:contain">
+  <img src="grad3.jpg" alt="Research book" loading="lazy" class="gimg">
   <figcaption>Research book</figcaption>
 </figure>
 <figure class="item" style="margin:0">
-  <img src="grad4.jpg" alt="Signing the graduation shirt" loading="lazy" style="width:100%;height:320px;object-fit:contain">
+  <img src="grad4.jpg" alt="Signing the graduation shirt" loading="lazy" class="gimg">
   <figcaption>Signing the graduation shirt</figcaption>
 </figure>
 <figure class="item" style="margin:0">
-  <img src="grad5.jpg" alt="Class of 2026 celebration" loading="lazy" style="width:100%;height:320px;object-fit:contain">
+  <img src="grad5.jpg" alt="Class of 2026 celebration" loading="lazy" class="gimg">
   <figcaption>Class of 2026 celebration</figcaption>
 </figure>
 <figure class="item" style="margin:0">
-  <img src="grad6.jpg" alt="With well-wishers" loading="lazy" style="width:100%;height:320px;object-fit:contain">
+  <img src="grad6.jpg" alt="With well-wishers" loading="lazy" class="gimg">
   <figcaption>With well-wishers</figcaption>
 </figure>
 <figure class="item" style="margin:0">
-  <img src="grad7.jpg" alt="Class of 2026 graduands" loading="lazy" style="width:100%;height:320px;object-fit:contain">
+  <img src="grad7.jpg" alt="Class of 2026 graduands" loading="lazy" class="gimg">
   <figcaption>Class of all years graduates</figcaption>
 </figure>
 <figure class="item" style="margin:0">
-  <img src="grad8.jpg" alt="Graduation portrait" loading="lazy" style="width:100%;height:320px;object-fit:contain">
+  <img src="grad8.jpg" alt="Graduation portrait" loading="lazy" class="gimg">
   <figcaption>Graduation portrait</figcaption>
 </figure>
 </div>
@@ -529,6 +541,18 @@ section h2.in{animation:h2glow 1.6s ease .4s 1}
     window.addEventListener('resize',fit);
     window.addEventListener('load',fit);
     if(document.fonts&&document.fonts.ready){document.fonts.ready.then(fit);}
+  })();
+  // Tap a graduation photo to see it large
+  (function(){
+    var imgs=document.querySelectorAll('#photos .gimg'); if(!imgs.length) return;
+    var lb=document.createElement('div'); lb.className='lb'; lb.setAttribute('role','dialog'); lb.setAttribute('aria-label','Photo viewer');
+    lb.innerHTML='<b aria-hidden="true">&times;</b><img alt=""><p></p>';
+    document.body.appendChild(lb);
+    var big=lb.querySelector('img'), cap=lb.querySelector('p');
+    function close(){lb.classList.remove('open');}
+    imgs.forEach(function(im){im.addEventListener('click',function(){big.src=im.currentSrc||im.src;big.alt=im.alt;cap.textContent=im.alt;lb.classList.add('open');});});
+    lb.addEventListener('click',close);
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
   })();
   var els=document.querySelectorAll('section h2,section .lead,.item,.cat,.role,.big,.quote,.cols>div,.cols li,.steps li,.flow li,section .btn,.contact p,.contact h3,.pres .photo');
   if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('reveal','in')});return;}
